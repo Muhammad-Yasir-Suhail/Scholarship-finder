@@ -1,0 +1,24 @@
+# Claude / editor tooling
+.claude/
+.vscode/
+.idea/
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials*.json
+
+# Vercel
+.vercel/
+
+# Node / OS
+node_modules/
+npm-debug.log*
+.DS_Store
+Thumbs.db

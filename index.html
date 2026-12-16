@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scholarship Finder</title>
+  <meta name="description" content="Find scholarships for every country and university, with full application process, preparation steps, interview questions and tips.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=16">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#/" aria-label="Scholarship Finder home"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="21" cy="11" r="5" fill="currentColor"/><path d="M2 27c5-7 10-9 15-6s9 3 13-1v7H2z" fill="currentColor" opacity=".55"/></svg><span class="word">Scholarship Finder</span></a>
+      <nav class="mainnav" id="mainnav">
+        <a href="#/scholarships" data-nav="scholarships">Scholarships</a>
+        <a href="#/countries" data-nav="countries">Countries</a>
+        <a href="#/universities" data-nav="universities">Universities</a>
+        <a href="#/supervisors" data-nav="supervisors">Professors</a>
+        <a href="#/guides" data-nav="guides">Guides</a>
+        <a href="#/updates" data-nav="updates">Latest</a>
+        <a href="#/saved" data-nav="saved">My list <span class="pill" id="savedCount">0</span></a>
+      </nav>
+      <label class="from">
+        <span>I'm from</span>
+        <select id="myCountry" aria-label="Your nationality"></select>
+      </label>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    </div>
+  </header>
+  <main id="app" class="wrap"></main>
+  <footer class="footer">
+    <div class="wrap">
+      <p><b>Always confirm on the official website.</b> Amounts, eligible countries and dates change every year. Status is calculated from each scholarship's usual yearly window and from dates the updater detects on official pages.</p>
+      <p id="footUpdated"></p>
+    </div>
+  </footer>
+  <script src="data/countries.js?v=16"></script>
+  <script src="data/guides.js?v=16"></script>
+  <script src="data/scholarships-1.js?v=16"></script>
+  <script src="data/scholarships-2.js?v=16"></script>
+  <script src="data/universities.js?v=16"></script>
+  <script src="data/world-universities.js?v=16"></script>
+  <script src="data/updates.js?v=16"></script>
+  <script src="js/app.js?v=16"></script>
+</body>
+</html>
