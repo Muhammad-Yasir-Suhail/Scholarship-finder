@@ -1,5 +1,7 @@
 # Scholarship Finder
 
+**Live site: https://scholarship-finder-fawn.vercel.app**
+
 Find every scholarship you can apply for, in one place: by country, by university, or by research topic. Each scholarship comes with the full application process, a preparation plan, the tests and interview questions you can expect, and how to win it.
 
 ![Scholarship Finder home page](docs/screenshots/home.png)
